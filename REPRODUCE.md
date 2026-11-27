@@ -68,6 +68,7 @@ runs when the repository is built.
 | `ควบคุมการขายทอดตลาดและค้าของเก่า-พุทธศักราช-2474` | พระราชบัญญัติควบคุมการขายทอดตลาดและค้าของเก่า พุทธศักราช 2474 | พระราชบัญญัติควบคุมการขายทอดตลาดและค้าของเก่า พุทธศักราช 2474 | 7 | 1931-10-01 | 2023-10-25 |
 | `ล้างมลทินผู้กระทำผิดทางการเมือง-ร.ศ.-130-พุทธศักราช-2475` | พระราชบัญญัติล้างมลทินผู้กระทำผิดทางการเมือง ร.ศ. 130 พุทธศักราช 2475 | พระราชบัญญัติล้างมลทินผู้กระทำผิดทางการเมือง ร.ศ. 130 พุทธศักราช 2475 | 1 | 1932-12-07 | 1932-12-07 |
 | `ว่าด้วยการยึดทรัพย์สินของกสิกร-พุทธศักราช-2475` | พระราชบัญญัติว่าด้วยการยึดทรัพย์สินของกสิกร พุทธศักราช 2475 | พระราชบัญญัติว่าด้วยการยึดทรัพย์สินของกสิกร พุทธศักราช 2475 | 1 | 1932-09-22 | 1932-09-22 |
+| `จัดการกู้เงินภายในประเทศ-พุทธศักราช-2476` | พระราชบัญญัติจัดการกู้เงินภายในประเทศ พุทธศักราช 2476 | พระราชบัญญัติจัดการกู้เงินภายในประเทศ พุทธศักราช 2476 | 1 | 1933-04-17 | 1933-04-17 |
 
 ## Growth
 
@@ -76,8 +77,8 @@ act's commits in in-force order, so `git log` order is not date order across act
 trailer (tools/thai.py does). Commits for days before 1970 carry the date 1 January 1970 (git cannot store
 earlier dates) and say so in the message.
 
-- This growth (2026-11-27): 1 law commits for ว่าด้วยการยึดทรัพย์สินของกสิกร-พุทธศักราช-2475, and 1 documentation commit.
-- check_repo: 1 texts (8 files), 0 mismatches; 1 texts word for word (1374 letters), 0 mismatches.
+- This growth (2026-11-27): 1 law commits for จัดการกู้เงินภายในประเทศ-พุทธศักราช-2476, and 1 documentation commit.
+- check_repo: 1 texts (9 files), 0 mismatches; 1 texts word for word (1291 letters), 0 mismatches.
 - Second append from the same head into a scratch clone: identical = true (2 commits).
 
 ## Decisions made by hand
