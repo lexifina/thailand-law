@@ -94,6 +94,7 @@ runs when the repository is built.
 | `จัดตั้งศาลจังหวัดที่อำเภอยะโสธร-จังหวัดอุบลราชธานี-พุทธศักราช-2480` | พระราชบัญญัติจัดตั้งศาลจังหวัดที่อำเภอยะโสธร จังหวัดอุบลราชธานี พุทธศักราช 2480 | พระราชบัญญัติจัดตั้งศาลจังหวัดที่อำเภอยะโสธร จังหวัดอุบลราชธานี พุทธศักราช 2480 | 1 | 1937-09-06 | 1937-09-06 |
 | `ควบคุมกิจการธนาคาร-พุทธศักราช-2480` | พระราชบัญญัติควบคุมกิจการธนาคาร พุทธศักราช 2480 | พระราชบัญญัติควบคุมกิจการธนาคาร พุทธศักราช 2480 | 1 | 1938-04-01 | 1938-04-01 |
 | `ราชองครักษ์-พุทธศักราช-2480` | พระราชบัญญัติราชองครักษ์ พุทธศักราช 2480 | พระราชบัญญัติราชองครักษ์ พุทธศักราช 2480 | 3 | 1938-02-07 | 1978-08-18 |
+| `เหรียญรัตนาภรณ์-รัชกาลที่-8-พุทธศักราช-2480` | พระราชบัญญัติเหรียญรัตนาภรณ์ รัชกาลที่ 8 พุทธศักราช 2480 | พระราชบัญญัติเหรียญรัตนาภรณ์ รัชกาลที่ 8 พุทธศักราช 2480 | 1 | 1937-08-23 | 1937-08-23 |
 
 ## Growth
 
@@ -102,9 +103,9 @@ act's commits in in-force order, so `git log` order is not date order across act
 trailer (tools/thai.py does). Commits for days before 1970 carry the date 1 January 1970 (git cannot store
 earlier dates) and say so in the message.
 
-- This growth (2026-11-27): 3 law commits for ราชองครักษ์-พุทธศักราช-2480, and 1 documentation commit.
-- check_repo: 3 texts (62 files), 0 mismatches; 3 texts word for word (9229 letters), 0 mismatches.
-- Second append from the same head into a scratch clone: identical = true (2 commits).
+- This growth (2026-11-27): 1 law commits for เหรียญรัตนาภรณ์-รัชกาลที่-8-พุทธศักราช-2480, and 1 documentation commit.
+- check_repo: 1 texts (8 files), 0 mismatches; 1 texts word for word (2209 letters), 0 mismatches.
+- Second append from the same head into a scratch clone: identical = true (4 commits).
 
 ## Decisions made by hand
 
