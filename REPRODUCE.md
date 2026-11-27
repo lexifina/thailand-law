@@ -61,6 +61,7 @@ runs when the repository is built.
 | `firearms` | พระราชบัญญัติอาวุธปืน เครื่องกระสุนปืน วัตถุระเบิด และดอกไม้เพลิง พุทธศักราช 2477 (ยกเลิก) | Firearms Act, B.E. 2490 (1947) | 1 | 1934-08-19 | 1934-08-19 |
 | `เหรียญทวีธาภิเศกรัชกาลที่-๔` | พระราชบัญญัติเหรียญทวีธาภิเศกรัชกาลที่ ๔ รัตนโกสินทรศก 122 | พระราชบัญญัติเหรียญทวีธาภิเศกรัชกาลที่ ๔ รัตนโกสินทรศก 122 | 1 | 1903-10-03 | 1903-10-03 |
 | `เหรียญรัชมงคล` | พระราชบัญญัติเหรียญรัชมงคล รัตนโกสินทรศก 126 | พระราชบัญญัติเหรียญรัชมงคล รัตนโกสินทรศก 126 | 1 | 1907-11-30 | 1907-11-30 |
+| `จัดวางการรถไฟและทางหลวง` | พระราชบัญญัติจัดวางการรถไฟและทางหลวง พระพุทธศักราช 2464 | พระราชบัญญัติจัดวางการรถไฟและทางหลวง พระพุทธศักราช 2464 | 6 | 1921-08-15 | 1935-05-05 |
 
 ## Growth
 
@@ -69,8 +70,8 @@ act's commits in in-force order, so `git log` order is not date order across act
 trailer (tools/thai.py does). Commits for days before 1970 carry the date 1 January 1970 (git cannot store
 earlier dates) and say so in the message.
 
-- This growth (2026-11-27): 1 law commits for เหรียญรัชมงคล, and 1 documentation commit.
-- check_repo: 1 texts (8 files), 0 mismatches; 1 texts word for word (2683 letters), 0 mismatches.
+- This growth (2026-11-27): 6 law commits for จัดวางการรถไฟและทางหลวง, and 1 documentation commit.
+- check_repo: 6 texts (994 files), 0 mismatches; 6 texts word for word (358559 letters), 0 mismatches.
 - Second append from the same head into a scratch clone: identical = true (2 commits).
 
 ## Decisions made by hand
