@@ -86,6 +86,7 @@ runs when the repository is built.
 | `ยศทหาร-พุทธศักราช-2479` | พระราชบัญญัติยศทหาร พุทธศักราช 2479 | พระราชบัญญัติยศทหาร พุทธศักราช 2479 | 8 | 1936-11-08 | 2013-11-21 |
 | `เรือนจำทหาร-พุทธศักราช-2479` | พระราชบัญญัติเรือนจำทหาร พุทธศักราช 2479 | พระราชบัญญัติเรือนจำทหาร พุทธศักราช 2479 | 3 | 1937-03-29 | 2007-05-05 |
 | `เสื้อครุยเนติบัณฑิต-พุทธศักราช-2479` | พระราชบัญญัติเสื้อครุยเนติบัณฑิต พุทธศักราช 2479 | พระราชบัญญัติเสื้อครุยเนติบัณฑิต พุทธศักราช 2479 | 1 | 1937-04-01 | 1937-04-01 |
+| `โอนที่ดินซึ่งเป็นสาธารณสมบัติของแผ่นดิน-ตำบลคลองตัน-อำเภอพระโขนง-จังหว` | พระราชบัญญัติโอนที่ดินซึ่งเป็นสาธารณสมบัติของแผ่นดิน ตำบลคลองตัน อำเภอพระโขนง จังหวัดพระนคร ให้แก่พระอโศกมนตรี (เรียม เศวตเศรณี) พุทธศักราช 2478 | พระราชบัญญัติโอนที่ดินซึ่งเป็นสาธารณสมบัติของแผ่นดิน ตำบลคลองตัน อำเภอพระโขนง จังหวัดพระนคร ให้แก่พระอโศกมนตรี (เรียม เศวตเศรณี) พุทธศักราช 2478 | 1 | 1936-04-08 | 1936-04-08 |
 
 ## Growth
 
@@ -94,9 +95,9 @@ act's commits in in-force order, so `git log` order is not date order across act
 trailer (tools/thai.py does). Commits for days before 1970 carry the date 1 January 1970 (git cannot store
 earlier dates) and say so in the message.
 
-- This growth (2026-11-27): 1 law commits for เสื้อครุยเนติบัณฑิต-พุทธศักราช-2479, and 1 documentation commit.
-- check_repo: 1 texts (9 files), 0 mismatches; 1 texts word for word (1442 letters), 0 mismatches.
-- Second append from the same head into a scratch clone: identical = true (4 commits).
+- This growth (2026-11-27): 1 law commits for โอนที่ดินซึ่งเป็นสาธารณสมบัติของแผ่นดิน-ตำบลคลองตัน-อำเภอพระโขนง-จังหว, and 1 documentation commit.
+- check_repo: 1 texts (6 files), 0 mismatches; 1 texts word for word (1258 letters), 0 mismatches.
+- Second append from the same head into a scratch clone: identical = true (2 commits).
 
 ## Decisions made by hand
 
