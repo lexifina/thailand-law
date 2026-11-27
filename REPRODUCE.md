@@ -79,6 +79,7 @@ runs when the repository is built.
 | `จดทะเบียนครอบครัว-พุทธศักราช-2478` | พระราชบัญญัติจดทะเบียนครอบครัว พุทธศักราช 2478 | พระราชบัญญัติจดทะเบียนครอบครัว พุทธศักราช 2478 | 3 | 1935-10-01 | 1990-09-27 |
 | `จัดตั้งศาลแขวงสำหรับจังหวัดพระนครและจังหวัดธนบุรี-พุทธศักราช-2478` | พระราชบัญญัติจัดตั้งศาลแขวงสำหรับจังหวัดพระนครและจังหวัดธนบุรี พุทธศักราช 2478 | พระราชบัญญัติจัดตั้งศาลแขวงสำหรับจังหวัดพระนครและจังหวัดธนบุรี พุทธศักราช 2478 | 1 | 1935-10-01 | 1935-10-01 |
 | `จัดตั้งศาลแขวงสำหรับหัวเมือง-พุทธศักราช-2478` | พระราชบัญญัติจัดตั้งศาลแขวงสำหรับหัวเมือง พุทธศักราช 2478 | พระราชบัญญัติจัดตั้งศาลแขวงสำหรับหัวเมือง พุทธศักราช 2478 | 1 | 1935-11-17 | 1935-11-17 |
+| `จัดตั้งศาลจังหวัดที่อำเภอสุโขทัยธานี-จังหวัดสวรรคโลก-พุทธศักราช-2477` | พระราชบัญญัติจัดตั้งศาลจังหวัดที่อำเภอสุโขทัยธานี จังหวัดสวรรคโลก พุทธศักราช 2477 | พระราชบัญญัติจัดตั้งศาลจังหวัดที่อำเภอสุโขทัยธานี จังหวัดสวรรคโลก พุทธศักราช 2477 | 1 | 1935-04-14 | 1935-04-14 |
 
 ## Growth
 
@@ -87,8 +88,8 @@ act's commits in in-force order, so `git log` order is not date order across act
 trailer (tools/thai.py does). Commits for days before 1970 carry the date 1 January 1970 (git cannot store
 earlier dates) and say so in the message.
 
-- This growth (2026-11-27): 1 law commits for จัดตั้งศาลแขวงสำหรับหัวเมือง-พุทธศักราช-2478, and 1 documentation commit.
-- check_repo: 1 texts (14 files), 0 mismatches; 1 texts word for word (1792 letters), 0 mismatches.
+- This growth (2026-11-27): 1 law commits for จัดตั้งศาลจังหวัดที่อำเภอสุโขทัยธานี-จังหวัดสวรรคโลก-พุทธศักราช-2477, and 1 documentation commit.
+- check_repo: 1 texts (7 files), 0 mismatches; 1 texts word for word (1222 letters), 0 mismatches.
 - Second append from the same head into a scratch clone: identical = true (2 commits).
 
 ## Decisions made by hand
