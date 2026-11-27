@@ -64,6 +64,7 @@ runs when the repository is built.
 | `จัดวางการรถไฟและทางหลวง` | พระราชบัญญัติจัดวางการรถไฟและทางหลวง พระพุทธศักราช 2464 | พระราชบัญญัติจัดวางการรถไฟและทางหลวง พระพุทธศักราช 2464 | 6 | 1921-08-15 | 1935-05-05 |
 | `สำหรับรักษาช้างป่า` | พระราชบัญญัติสำหรับรักษาช้างป่า พระพุทธศักราช 2464 | พระราชบัญญัติสำหรับรักษาช้างป่า พระพุทธศักราช 2464 | 3 | 1921-06-26 | 2023-10-25 |
 | `เหรียญศารทูลมาลา` | พระราชบัญญัติเหรียญศารทูลมาลา พระพุทธศักราช 2468 | พระราชบัญญัติเหรียญศารทูลมาลา พระพุทธศักราช 2468 | 1 | 1926-01-01 | 1926-01-01 |
+| `เหรียญรัตนาภรณ์-รัชกาลที่-7-พุทธศักราช-2469` | พระราชบัญญัติเหรียญรัตนาภรณ์ รัชกาลที่ 7 พุทธศักราช 2469 | พระราชบัญญัติเหรียญรัตนาภรณ์ รัชกาลที่ 7 พุทธศักราช 2469 | 1 | 1926-10-17 | 1926-10-17 |
 
 ## Growth
 
@@ -72,9 +73,9 @@ act's commits in in-force order, so `git log` order is not date order across act
 trailer (tools/thai.py does). Commits for days before 1970 carry the date 1 January 1970 (git cannot store
 earlier dates) and say so in the message.
 
-- This growth (2026-11-27): 1 law commits for เหรียญศารทูลมาลา, and 1 documentation commit.
-- check_repo: 1 texts (12 files), 0 mismatches; 1 texts word for word (2683 letters), 0 mismatches.
-- Second append from the same head into a scratch clone: identical = true (4 commits).
+- This growth (2026-11-27): 1 law commits for เหรียญรัตนาภรณ์-รัชกาลที่-7-พุทธศักราช-2469, and 1 documentation commit.
+- check_repo: 1 texts (6 files), 0 mismatches; 1 texts word for word (2572 letters), 0 mismatches.
+- Second append from the same head into a scratch clone: identical = true (2 commits).
 
 ## Decisions made by hand
 
