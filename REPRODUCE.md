@@ -71,6 +71,7 @@ runs when the repository is built.
 | `จัดการกู้เงินภายในประเทศ-พุทธศักราช-2476` | พระราชบัญญัติจัดการกู้เงินภายในประเทศ พุทธศักราช 2476 | พระราชบัญญัติจัดการกู้เงินภายในประเทศ พุทธศักราช 2476 | 1 | 1933-04-17 | 1933-04-17 |
 | `นิรโทษกรรมในการจัดการให้คณะรัฐมนตรีลาออกเพื่อให้มีการเปิดสภาผู้แทนราษฎ` | พระราชบัญญัตินิรโทษกรรมในการจัดการให้คณะรัฐมนตรีลาออกเพื่อให้มีการเปิดสภาผู้แทนราษฎรตามรัฐธรรมนูญ พุทธศักราช 2476 | พระราชบัญญัตินิรโทษกรรมในการจัดการให้คณะรัฐมนตรีลาออกเพื่อให้มีการเปิดสภาผู้แทนราษฎรตามรัฐธรรมนูญ พุทธศักราช 2476 | 1 | 1933-06-25 | 1933-06-25 |
 | `กำหนดเขตหวงห้ามและจัดซื้อที่ดินเพื่อจัดสร้างการชลประทานในจังหวัดเชียงใ` | พระราชบัญญัติกำหนดเขตหวงห้ามและจัดซื้อที่ดินเพื่อจัดสร้างการชลประทานในจังหวัดเชียงใหม่ พุทธศักราช 2476 | พระราชบัญญัติกำหนดเขตหวงห้ามและจัดซื้อที่ดินเพื่อจัดสร้างการชลประทานในจังหวัดเชียงใหม่ พุทธศักราช 2476 | 2 | 1933-11-19 | 1933-11-19 |
+| `ว่าด้วยวินัยทหาร-พุทธศักราช-2476` | พระราชบัญญัติว่าด้วยวินัยทหาร พุทธศักราช 2476 | พระราชบัญญัติว่าด้วยวินัยทหาร พุทธศักราช 2476 | 5 | 1933-08-20 | 1962-11-28 |
 
 ## Growth
 
@@ -79,9 +80,9 @@ act's commits in in-force order, so `git log` order is not date order across act
 trailer (tools/thai.py does). Commits for days before 1970 carry the date 1 January 1970 (git cannot store
 earlier dates) and say so in the message.
 
-- This growth (2026-11-27): 2 law commits for กำหนดเขตหวงห้ามและจัดซื้อที่ดินเพื่อจัดสร้างการชลประทานในจังหวัดเชียงใ, and 1 documentation commit.
-- check_repo: 1 texts (1 files), 0 mismatches; 1 texts word for word (174 letters), 0 mismatches.
-- Second append from the same head into a scratch clone: identical = true (2 commits).
+- This growth (2026-11-27): 5 law commits for ว่าด้วยวินัยทหาร-พุทธศักราช-2476, and 1 documentation commit.
+- check_repo: 5 texts (181 files), 0 mismatches; 5 texts word for word (50620 letters), 0 mismatches.
+- Second append from the same head into a scratch clone: identical = true (3 commits).
 
 ## Decisions made by hand
 
