@@ -66,6 +66,7 @@ runs when the repository is built.
 | `เหรียญศารทูลมาลา` | พระราชบัญญัติเหรียญศารทูลมาลา พระพุทธศักราช 2468 | พระราชบัญญัติเหรียญศารทูลมาลา พระพุทธศักราช 2468 | 1 | 1926-01-01 | 1926-01-01 |
 | `เหรียญรัตนาภรณ์-รัชกาลที่-7-พุทธศักราช-2469` | พระราชบัญญัติเหรียญรัตนาภรณ์ รัชกาลที่ 7 พุทธศักราช 2469 | พระราชบัญญัติเหรียญรัตนาภรณ์ รัชกาลที่ 7 พุทธศักราช 2469 | 1 | 1926-10-17 | 1926-10-17 |
 | `ควบคุมการขายทอดตลาดและค้าของเก่า-พุทธศักราช-2474` | พระราชบัญญัติควบคุมการขายทอดตลาดและค้าของเก่า พุทธศักราช 2474 | พระราชบัญญัติควบคุมการขายทอดตลาดและค้าของเก่า พุทธศักราช 2474 | 7 | 1931-10-01 | 2023-10-25 |
+| `ล้างมลทินผู้กระทำผิดทางการเมือง-ร.ศ.-130-พุทธศักราช-2475` | พระราชบัญญัติล้างมลทินผู้กระทำผิดทางการเมือง ร.ศ. 130 พุทธศักราช 2475 | พระราชบัญญัติล้างมลทินผู้กระทำผิดทางการเมือง ร.ศ. 130 พุทธศักราช 2475 | 1 | 1932-12-07 | 1932-12-07 |
 
 ## Growth
 
@@ -74,9 +75,9 @@ act's commits in in-force order, so `git log` order is not date order across act
 trailer (tools/thai.py does). Commits for days before 1970 carry the date 1 January 1970 (git cannot store
 earlier dates) and say so in the message.
 
-- This growth (2026-11-27): 7 law commits for ควบคุมการขายทอดตลาดและค้าของเก่า-พุทธศักราช-2474, and 1 documentation commit.
-- check_repo: 7 texts (152 files), 0 mismatches; 7 texts word for word (47285 letters), 0 mismatches.
-- Second append from the same head into a scratch clone: identical = true (2 commits).
+- This growth (2026-11-27): 1 law commits for ล้างมลทินผู้กระทำผิดทางการเมือง-ร.ศ.-130-พุทธศักราช-2475, and 1 documentation commit.
+- check_repo: 1 texts (1 files), 0 mismatches; 1 texts word for word (652 letters), 0 mismatches.
+- Second append from the same head into a scratch clone: identical = true (8 commits).
 
 ## Decisions made by hand
 
