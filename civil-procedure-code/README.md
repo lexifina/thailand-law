@@ -7,7 +7,7 @@ Civil Procedure Code. Source: <https://searchlaw.ocs.go.th/council-of-state/#/pu
 | Provision | File | Times changed | Last changed |
 | --- | --- | ---: | --- |
 | ชื่อและคำปรารภ | [title.md](title.md) | 3 | 2025-09-10 |
-| มาตรา 1 | [s-001.md](s-001.md) | 2 | 2005-07-28 |
+| มาตรา 1 | [s-001.md](s-001.md) | 3 | 2025-09-10 |
 | มาตรา 2 | [s-002.md](s-002.md) | 0 |  |
 | มาตรา 3 | [s-003.md](s-003.md) | 1 | 1991-08-28 |
 | มาตรา 4 | [s-004.md](s-004.md) | 2 | 1991-08-28 |
@@ -57,7 +57,7 @@ Civil Procedure Code. Source: <https://searchlaw.ocs.go.th/council-of-state/#/pu
 | มาตรา 39 | [s-039.md](s-039.md) | 0 |  |
 | มาตรา 40 | [s-040.md](s-040.md) | 2 | 2008-05-11 |
 | มาตรา 41 | [s-041.md](s-041.md) | 1 | 1984-10-03 |
-| มาตรา 42 | [s-042.md](s-042.md) | 0 |  |
+| มาตรา 42 | [s-042.md](s-042.md) | 1 | 2025-09-10 |
 | มาตรา 43 | [s-043.md](s-043.md) | 0 |  |
 | มาตรา 44 | [s-044.md](s-044.md) | 0 |  |
 | มาตรา 45 | [s-045.md](s-045.md) | 0 |  |
