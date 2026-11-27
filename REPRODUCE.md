@@ -107,6 +107,7 @@ runs when the repository is built.
 | `วินัยข้าราชการกรมราชทัณฑ์-พุทธศักราช-2482` | พระราชบัญญัติวินัยข้าราชการกรมราชทัณฑ์ พุทธศักราช 2482 | พระราชบัญญัติวินัยข้าราชการกรมราชทัณฑ์ พุทธศักราช 2482 | 2 | 1939-10-26 | 2002-10-09 |
 | `สัตว์พาหนะ-พุทธศักราช-2482` | พระราชบัญญัติสัตว์พาหนะ พุทธศักราช 2482 | พระราชบัญญัติสัตว์พาหนะ พุทธศักราช 2482 | 2 | 1941-01-05 | 2023-10-25 |
 | `ห้ามนำของที่มีการแสดงกำเนิดเป็นเท็จเข้ามา-พุทธศักราช-2481` | พระราชบัญญัติห้ามนำของที่มีการแสดงกำเนิดเป็นเท็จเข้ามา พุทธศักราช 2481 | พระราชบัญญัติห้ามนำของที่มีการแสดงกำเนิดเป็นเท็จเข้ามา พุทธศักราช 2481 | 1 | 1939-04-17 | 1939-04-17 |
+| `โอนที่ดินซึ่งเป็นสาธารณสมบัติของแผ่นดิน-ตำบลท่าประดู่-อำเภอเมืองระยอง-` | พระราชบัญญัติโอนที่ดินซึ่งเป็นสาธารณสมบัติของแผ่นดิน ตำบลท่าประดู่ อำเภอเมืองระยอง จังหวัดระยอง ให้แก่กรมโยธาเทศบาล พุทธศักราช 2481 | พระราชบัญญัติโอนที่ดินซึ่งเป็นสาธารณสมบัติของแผ่นดิน ตำบลท่าประดู่ อำเภอเมืองระยอง จังหวัดระยอง ให้แก่กรมโยธาเทศบาล พุทธศักราช 2481 | 1 | 1939-04-26 | 1939-04-26 |
 
 ## Growth
 
@@ -115,9 +116,9 @@ act's commits in in-force order, so `git log` order is not date order across act
 trailer (tools/thai.py does). Commits for days before 1970 carry the date 1 January 1970 (git cannot store
 earlier dates) and say so in the message.
 
-- This growth (2026-11-27): 1 law commits for ห้ามนำของที่มีการแสดงกำเนิดเป็นเท็จเข้ามา-พุทธศักราช-2481, and 1 documentation commit.
-- check_repo: 1 texts (10 files), 0 mismatches; 1 texts word for word (2240 letters), 0 mismatches.
-- Second append from the same head into a scratch clone: identical = true (3 commits).
+- This growth (2026-11-27): 1 law commits for โอนที่ดินซึ่งเป็นสาธารณสมบัติของแผ่นดิน-ตำบลท่าประดู่-อำเภอเมืองระยอง-, and 1 documentation commit.
+- check_repo: 1 texts (6 files), 0 mismatches; 1 texts word for word (1132 letters), 0 mismatches.
+- Second append from the same head into a scratch clone: identical = true (2 commits).
 
 ## Decisions made by hand
 
