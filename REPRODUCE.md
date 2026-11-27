@@ -74,6 +74,7 @@ runs when the repository is built.
 | `ว่าด้วยวินัยทหาร-พุทธศักราช-2476` | พระราชบัญญัติว่าด้วยวินัยทหาร พุทธศักราช 2476 | พระราชบัญญัติว่าด้วยวินัยทหาร พุทธศักราช 2476 | 5 | 1933-08-20 | 1962-11-28 |
 | `เหรียญพิทักษ์รัฐธรรมนูญ-พุทธศักราช-2476` | พระราชบัญญัติเหรียญพิทักษ์รัฐธรรมนูญ พุทธศักราช 2476 | พระราชบัญญัติเหรียญพิทักษ์รัฐธรรมนูญ พุทธศักราช 2476 | 1 | 1933-12-09 | 1933-12-09 |
 | `ว่าด้วยการโอนที่ดินซึ่งเป็นสาธารณสมบัติของแผ่นดิน-ตำบลบางเมือง-อำเภอสม` | พระราชบัญญัติว่าด้วยการโอนที่ดินซึ่งเป็นสาธารณสมบัติของแผ่นดิน ตำบลบางเมือง อำเภอสมุทรปราการ จังหวัดสมุทรปราการ ให้สุขาภิบาลเมืองสมุทรปราการ พุทธศักราช 2476 | พระราชบัญญัติว่าด้วยการโอนที่ดินซึ่งเป็นสาธารณสมบัติของแผ่นดิน ตำบลบางเมือง อำเภอสมุทรปราการ จังหวัดสมุทรปราการ ให้สุขาภิบาลเมืองสมุทรปราการ พุทธศักราช 2476 | 1 | 1933-08-27 | 1933-08-27 |
+| `ไปรษณีย์-พุทธศักราช-2477` | พระราชบัญญัติไปรษณีย์ พุทธศักราช 2477 | พระราชบัญญัติไปรษณีย์ พุทธศักราช 2477 | 2 | 1935-02-10 | 1940-08-13 |
 
 ## Growth
 
@@ -82,8 +83,8 @@ act's commits in in-force order, so `git log` order is not date order across act
 trailer (tools/thai.py does). Commits for days before 1970 carry the date 1 January 1970 (git cannot store
 earlier dates) and say so in the message.
 
-- This growth (2026-11-27): 1 law commits for ว่าด้วยการโอนที่ดินซึ่งเป็นสาธารณสมบัติของแผ่นดิน-ตำบลบางเมือง-อำเภอสม, and 1 documentation commit.
-- check_repo: 1 texts (6 files), 0 mismatches; 1 texts word for word (4433 letters), 0 mismatches.
+- This growth (2026-11-27): 2 law commits for ไปรษณีย์-พุทธศักราช-2477, and 1 documentation commit.
+- check_repo: 2 texts (170 files), 0 mismatches; 2 texts word for word (60233 letters), 0 mismatches.
 - Second append from the same head into a scratch clone: identical = true (2 commits).
 
 ## Decisions made by hand
