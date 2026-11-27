@@ -104,6 +104,7 @@ runs when the repository is built.
 | `เครื่องหมายราชการ-พุทธศักราช-2482` | พระราชบัญญัติเครื่องหมายราชการ พุทธศักราช 2482 | พระราชบัญญัติเครื่องหมายราชการ พุทธศักราช 2482 | 1 | 1939-10-30 | 1939-10-30 |
 | `จัดตั้งศาลจังหวัดที่อำเภอภูเขียว-จังหวัดชัยภูมิ-พุทธศักราช-2482` | พระราชบัญญัติจัดตั้งศาลจังหวัดที่อำเภอภูเขียว จังหวัดชัยภูมิ พุทธศักราช 2482 | พระราชบัญญัติจัดตั้งศาลจังหวัดที่อำเภอภูเขียว จังหวัดชัยภูมิ พุทธศักราช 2482 | 2 | 1939-10-16 | 1960-02-24 |
 | `ว่าด้วยสิทธิการประมงในเขตการประมงไทย-พุทธศักราช-2482` | พระราชบัญญัติว่าด้วยสิทธิการประมงในเขตการประมงไทย พุทธศักราช ๒๔๘๒ | พระราชบัญญัติว่าด้วยสิทธิการประมงในเขตการประมงไทย พุทธศักราช 2482 | 2 | 1939-10-07 | 1996-10-09 |
+| `วินัยข้าราชการกรมราชทัณฑ์-พุทธศักราช-2482` | พระราชบัญญัติวินัยข้าราชการกรมราชทัณฑ์ พุทธศักราช 2482 | พระราชบัญญัติวินัยข้าราชการกรมราชทัณฑ์ พุทธศักราช 2482 | 2 | 1939-10-26 | 2002-10-09 |
 
 ## Growth
 
@@ -112,8 +113,8 @@ act's commits in in-force order, so `git log` order is not date order across act
 trailer (tools/thai.py does). Commits for days before 1970 carry the date 1 January 1970 (git cannot store
 earlier dates) and say so in the message.
 
-- This growth (2026-11-27): 2 law commits for ว่าด้วยสิทธิการประมงในเขตการประมงไทย-พุทธศักราช-2482, and 1 documentation commit.
-- check_repo: 2 texts (38 files), 0 mismatches; 2 texts word for word (14769 letters), 0 mismatches.
+- This growth (2026-11-27): 2 law commits for วินัยข้าราชการกรมราชทัณฑ์-พุทธศักราช-2482, and 1 documentation commit.
+- check_repo: 2 texts (32 files), 0 mismatches; 2 texts word for word (10359 letters), 0 mismatches.
 - Second append from the same head into a scratch clone: identical = true (3 commits).
 
 ## Decisions made by hand
