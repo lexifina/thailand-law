@@ -11,7 +11,7 @@ The law of Thailand as a git history: one file per section, one commit per versi
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Thailand's national law, which global-law reads at `thailand/national/acts/`.
 
-**What is in it now:** 41 laws as the Office of the Council of State (OCS) consolidates them: the Constitution of B.E. 2560 (2017), six codes (among them the Civil and Commercial Code and the Criminal Code), 33 Acts and one Royal Ordinance, with 373 texts in force from 1926 to 2026. [`REPRODUCE.md`](REPRODUCE.md) lists every act with its number of texts and its first and last days; [`laws.csv`](laws.csv) lists every instrument with its Gazette reference and dates.
+**What is in it now:** 257 laws as the Office of the Council of State (OCS) consolidates them: the Constitution of B.E. 2560 (2017), 6 codes (among them the Civil and Commercial Code and the Criminal Code), 236 Acts and 14 Royal Ordinances, with 595 texts in force from 1903 to 2026. [`REPRODUCE.md`](REPRODUCE.md) lists every act with its number of texts and its first and last days; [`laws.csv`](laws.csv) lists every instrument with its Gazette reference and dates.
 
 Each act is a folder named in English, one file per section (มาตรา): `labour-protection/s-118.md` is มาตรา ๑๑๘ of the พระราชบัญญัติคุ้มครองแรงงาน พ.ศ. ๒๕๔๑, the Labour Protection Act B.E. 2541 (1998); `labour-protection/s-011-1.md` is มาตรา ๑๑/๑ and `criminal-code/s-277-bis.md` มาตรา ๒๗๗ ทวิ. `title.md` holds the title and preamble, `end/` what the OCS prints after the text (the note of reasons, each amending instrument's transitional provisions), and each act's `README.md` lists its sections and how often each changed.
 
