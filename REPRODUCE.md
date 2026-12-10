@@ -1194,6 +1194,6 @@ earlier dates) and say so in the message.
 
 ## What the AI did
 
-Claude Code with Claude Opus 5.5 (`claude-opus-5-5`) found the source, checked its terms, and wrote the
+An AI model found the source, checked its terms, and wrote the
 scripts. It did not write or edit any legal text; commit message wording comes from templates, and no
 model runs at build time.
