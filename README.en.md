@@ -13,7 +13,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** 1,152 laws as the Office of the Council of State (OCS) consolidates them: the Constitution of B.E. 2560 (2017), 8 codes (among them the Civil and Commercial Code and the Criminal Code), 1,092 Acts and 51 Royal Ordinances, with 3,025 texts in force from 1889 to 2026. [`REPRODUCE.md`](REPRODUCE.md) lists every act with its number of texts and its first and last days; [`laws.csv`](laws.csv) lists every instrument with its Gazette reference and dates.
 
-Each act is a folder named in English, one file per section (มาตรา): `labour-protection/s-118.md` is มาตรา ๑๑๘ of the พระราชบัญญัติคุ้มครองแรงงาน พ.ศ. ๒๕๔๑, the Labour Protection Act B.E. 2541 (1998); `labour-protection/s-011-1.md` is มาตรา ๑๑/๑ and `criminal-code/s-277-bis.md` มาตรา ๒๗๗ ทวิ. `title.md` holds the title and preamble, `end/` what the OCS prints after the text (the note of reasons, each amending instrument's transitional provisions), and each act's `README.md` lists its sections and how often each changed.
+Each act is a folder in the folder of its kind, as the OCS files it: `พระราชบัญญัติ/<year>/` for Acts (by the year promulgated), `พระราชบัญญัติประกอบรัฐธรรมนูญ/` for Organic Acts, `พระราชกำหนด/` for Royal Ordinances, `ประมวลกฎหมาย/` for codes, and `constitution/`; one file per section (มาตรา): `พระราชบัญญัติ/1998/labour-protection/s-118.md` is มาตรา ๑๑๘ of the พระราชบัญญัติคุ้มครองแรงงาน พ.ศ. ๒๕๔๑, the Labour Protection Act B.E. 2541 (1998); `พระราชบัญญัติ/1998/labour-protection/s-011-1.md` is มาตรา ๑๑/๑ and `ประมวลกฎหมาย/criminal-code/s-277-bis.md` มาตรา ๒๗๗ ทวิ. `title.md` holds the title and preamble, `end/` what the OCS prints after the text (the note of reasons, each amending instrument's transitional provisions), and each act's `README.md` lists its sections and how often each changed.
 
 The text is in Thai, with Thai digits, as the OCS publishes it. An English translation is not part of this record.
 
@@ -21,9 +21,9 @@ The text is in Thai, with Thai digits, as the OCS publishes it. An English trans
 
 | Question | Command |
 | --- | --- |
-| Every change to section 118 (severance pay) of the Labour Protection Act | `git log -p --word-diff -- labour-protection/s-118.md` |
-| Which instrument wrote each line of section 118? | `git blame labour-protection/s-118.md` |
-| Every version of the Labour Protection Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- labour-protection ':!labour-protection/README.md'` |
+| Every change to section 118 (severance pay) of the Labour Protection Act | `git log -p --word-diff --follow -- พระราชบัญญัติ/1998/labour-protection/s-118.md` |
+| Which instrument wrote each line of section 118? | `git blame พระราชบัญญัติ/1998/labour-protection/s-118.md` |
+| Every version of the Labour Protection Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- พระราชบัญญัติ/1998/labour-protection labour-protection ':!พระราชบัญญัติ/1998/labour-protection/README.md' ':!labour-protection/README.md'` |
 | Section 118 as in force on 1 January 2019 | `python tools/thai.py 2019-01-01 labour-protection 118` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -40,7 +40,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add thailand/national/acts
-python3 tools/law.py show 2026-01-01 thailand/national/acts/labour-protection/s-118.md
+python3 tools/law.py show 2026-01-01 thailand/national/acts/พระราชบัญญัติ/1998/labour-protection/s-118.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).

@@ -1183,7 +1183,7 @@
   },
   "tool": "tools/thai.py",
   "citation": {
-    "file": "([a-z-]+)/s-0*([0-9]+(?:-[0-9]+)?)\\.md",
+    "file": "(?:(?:พระราชบัญญัติ/[0-9]{4}|พระราชบัญญัติประกอบรัฐธรรมนูญ|พระราชกำหนด|ประมวลกฎหมาย)/)?([a-z-]+)/s-0*([0-9]+(?:-[0-9]+)?)\\.md",
     "cites": "มาตรา ?{n}([^0-9/๐-๙]|$)",
     "n_format": "thai-section: {n} is the section number in Thai digits, with /N for an inserted section: 83 -> ๘๓, 11-1 -> ๑๑/๑"
   },
