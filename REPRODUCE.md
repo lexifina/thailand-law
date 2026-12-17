@@ -16,6 +16,10 @@ runs when the repository is built.
 
 ## Acts
 
+Each folder below sits, since 2026-12-17, in the folder of its kind: `พระราชบัญญัติ/<year promulgated>/`,
+`พระราชบัญญัติประกอบรัฐธรรมนูญ/`, `พระราชกำหนด/` or `ประมวลกฎหมาย/` (`constitution/` stays at the top); see
+`STRUCTURE.md`.
+
 | Folder | Title | English | Texts in force | First | Last |
 | --- | --- | --- | ---: | --- | --- |
 | `constitution` | รัฐธรรมนูญแห่งราชอาณาจักรไทย | Constitution of the Kingdom of Thailand, B.E. 2560 (2017) | 2 | 2017-04-06 | 2021-11-22 |

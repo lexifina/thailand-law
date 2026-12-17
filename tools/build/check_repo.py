@@ -66,14 +66,18 @@ def tool(repo: str, *args: str) -> str:
 
 
 def files_at(repo: str, commit: str, slug: str) -> dict[str, str]:
-    out = subprocess.run(['git', 'ls-tree', '-r', commit, f'{slug}/'], cwd=repo, capture_output=True,
-                         text=True, encoding='utf-8').stdout.split('\n')
+    # The act's folder in that commit: <kind>/.../<slug> since 2026-12-17, <slug> before (tools/thai.py folder_at).
+    where = subprocess.run([sys.executable, '-X', 'utf8', '-c', 'import sys; sys.path.insert(0, "tools"); import thai; '
+                            f'print(thai.folder_at("{commit}", "{slug}"))'], cwd=repo, capture_output=True,
+                           text=True, encoding='utf-8').stdout.strip() or slug
+    out = subprocess.run(['git', '-c', 'core.quotePath=false', 'ls-tree', '-r', commit, f'{where}/'], cwd=repo,
+                         capture_output=True, text=True, encoding='utf-8').stdout.split('\n')
     blobs = []
     for line in out:
         if line:
             info, f = line.split('\t', 1)
             if f.endswith('.md') and not f.endswith('/README.md'):
-                blobs.append((f[len(slug) + 1:-3], info.split()[2]))
+                blobs.append((f[len(where) + 1:-3], info.split()[2]))
     data = subprocess.run(['git', 'cat-file', '--batch'], cwd=repo, capture_output=True,
                           input=''.join(f'{sha}\n' for _, sha in blobs).encode()).stdout
     res, pos = {}, 0

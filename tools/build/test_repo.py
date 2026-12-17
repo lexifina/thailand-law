@@ -7,8 +7,8 @@ It asserts that:
 1. `git blame` on a changed section names instruments (Gazette addresses) as authors of its lines;
 2. tools/thai.py gives the text before and after a known amendment, and each equals the file at that day's tag;
 3. `git log --follow` on a file lists its changes in the order they took effect;
-4. every tag resolves to a commit, every commit has an `In-force:` trailer, and every trailer block parses;
-5. no commit is authored by Lexifina except the documentation commit (the last one);
+4. every tag resolves to a commit, every law commit has an `In-force:` trailer, and every trailer block parses;
+5. Lexifina authors documentation commits only (laws are authored by their instrument or the OCS);
 6. every command in the README's table runs and prints something;
 7. the working tree is clean.
 With --record the result is written to verification.json next to this script (for REPRODUCE.md).
@@ -23,6 +23,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 EMAIL = re.compile(r'^rg-\d+-(sp)?\d+[abcd]-\d+@ratchakitcha\.invalid$')
+
+# The Labour Protection Act's folder since 2026-12-17 (labour-protection/ before; the tags keep that path).
+LP = 'พระราชบัญญัติ/1998/labour-protection'
 
 
 def default_repo() -> Path:
@@ -59,11 +62,11 @@ class Smoke:
             print(f'FAIL {name}: {exc}')
 
     def blame(self):
-        out = self.git('blame', '--line-porcelain', 'main', '--', 'labour-protection/s-005.md')
+        out = self.git('blame', '--line-porcelain', 'main', '--', f'{LP}/s-005.md')
         mails = {l[12:].strip('<>') for l in out.splitlines() if l.startswith('author-mail ')}
         assert mails and all(EMAIL.match(m) for m in mails), f'unexpected authors {mails}'
         assert len(mails) >= 3, f'only {mails}'
-        return f'labour-protection/s-005.md lines by {len(mails)} instruments'
+        return f'{LP}/s-005.md lines by {len(mails)} instruments'
 
     def on_date(self):
         done = []
@@ -83,7 +86,7 @@ class Smoke:
 
     def follow(self):
         out = self.git('log', '--follow', '--format=%(trailers:key=In-force,valueonly,separator=)', 'main', '--',
-                       'labour-protection/s-118.md')
+                       f'{LP}/s-118.md')
         days = [d.strip() for d in out.split('\n') if d.strip()]
         assert len(days) >= 2 and days == sorted(days, reverse=True), f'not in date order: {days}'
         return f's-118: {len(days)} changes, newest first, in date order'
@@ -92,28 +95,34 @@ class Smoke:
         tags = self.git('tag').split()
         for t in tags:
             self.git('rev-parse', '--verify', f'{t}^{{commit}}')
-        rows = self.git('log', '--format=%H%x00%B%x01', 'main').split('\x01')
+        rows = self.git('log', '--format=%H%x00%an%x00%B%x01', 'main').split('\x01')
         n = 0
         for r in rows:
             if not r.strip():
                 continue
-            h, body = r.strip('\n').split('\x00', 1)
+            h, author, body = r.strip('\n').split('\x00', 2)
+            if author == 'Lexifina':
+                continue  # documentation commits change no law; those pushed before trailers have no In-force
             parsed = subprocess.run(['git', 'interpret-trailers', '--parse'], cwd=self.repo, input=body.encode('utf-8'),
                                     capture_output=True).stdout.decode('utf-8')
             assert re.search(r'^In-force: \d{4}-\d{2}-\d{2}$', parsed, re.M), f'{h}: no In-force trailer parsed'
             n += 1
-        days = [d.strip() for d in self.git('log', '--reverse', '--format=%(trailers:key=In-force,valueonly,separator=)',
-                                            'main').split('\n') if d.strip()]
-        assert days == sorted(days), 'In-force days go backwards'
-        return f'{len(tags)} tags resolve; {n} commits with parsed In-force, in order'
+        # Laws appended later are added on top, so commit order across laws is not In-force order (the readers order
+        # by In-force); each provision's own order is checked by follow().
+        return f'{len(tags)} tags resolve; {n} law commits with parsed In-force'
 
     def lexifina(self):
-        rows = [l.split('\t') for l in self.git('log', '--format=%an\t%ae', 'main').split('\n') if l]
-        lex = [i for i, (a, e) in enumerate(rows) if a == 'Lexifina']
-        assert lex == [0], f'Lexifina authors commits {lex}'
-        others = rows[1:]
-        assert all(EMAIL.match(e) or e == 'ocs@ocs.invalid' for _, e in others), 'bad author email'
-        return f'only the documentation commit is by Lexifina; {len(others)} by instruments'
+        # Lexifina writes documentation commits only: Kind: documentation, or (pushed before trailers were written) no
+        # Kind and no In-force. Laws appended later are authored by their instrument (any Gazette address) or the OCS.
+        rows = [l.split('\t') for l in self.git('log', '--format=%an\t%ae\t%(trailers:key=Kind,valueonly,separator=)'
+                                                '\t%(trailers:key=In-force,valueonly,separator=)', 'main').split('\n') if l]
+        lex = [r for r in rows if r[0] == 'Lexifina']
+        bad = [r for r in lex if not (r[2].strip() == 'documentation' or not (r[2].strip() or r[3].strip()))]
+        assert not bad, f'Lexifina authors {len(bad)} commits that are not documentation'
+        others = [r for r in rows if r[0] != 'Lexifina']
+        assert all(EMAIL.match(r[1]) or r[1].endswith('@ratchakitcha.invalid')
+                   or r[1] in ('ocs@ocs.invalid', 'ocs@searchlaw.ocs.go.th.invalid') for r in others), 'bad author email'
+        return f'{len(lex)} documentation commits by Lexifina; {len(others)} by instruments'
 
     def readme(self):
         text = (self.repo / 'README.md').read_text(encoding='utf-8')
