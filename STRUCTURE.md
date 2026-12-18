@@ -14,7 +14,8 @@ kind is the category in the law's OCS timeline code (`laws.csv`, column `ocs_tim
 - `พระราชกำหนด/`: Royal Ordinances (1C; 51), one folder each: `พระราชกำหนด/alien-working/`.
 - `ประมวลกฎหมาย/`: codes (1D; 8), one folder each: `ประมวลกฎหมาย/civil-commercial-code/`,
   `ประมวลกฎหมาย/criminal-code/`.
-- `data/`: the README charts.
+- `data/`: the README charts, and `paths.json`: each act's folder, by the name its folder had at the top of the
+  repository until 2026-12-17, with the rules for a new act's folder, in the form the shared publisher reads.
 - `tools/`: `tools/thai.py` reads an act on a given day; `tools/build/` holds the parser, the OCS client and the
   checks (`check_repo.py`, `test_repo.py`).
 - `vulnerabilities/` and `visualisations/`: placeholders, each with a README.
